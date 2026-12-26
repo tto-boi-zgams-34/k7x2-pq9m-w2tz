@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "launcherMinVersion": "1.0.1",
+  "launcherMinVersion": "1.0.5",
   "games": [
     {
       "id": "containment",
