@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "launcherMinVersion": "1.0.5",
+  "launcherDownloadUrl": "https://eittolainen.itch.io/eitto-games-launcher",
   "games": [
     {
       "id": "containment",
