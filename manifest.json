@@ -123,7 +123,9 @@
       "enabled": false,
       "disabledMessage": "Remaster currently in development.",
       "comingSoon": true,
-      "releaseDate": "2027"
+      "releaseDate": "2027",
+      "leaderboards": [
+      { "id": "sneezing-simulator-sneezes", "name": "Most Sneezes", "stat": "sneezes" } ]
     },
     {
       "id": "interfectoremzombies3",
