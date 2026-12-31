@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "launcherMinVersion": "1.2.0",
+  "launcherMinVersion": "1.1.0",
   "bypassAccounts": false,
   "launcherDownloadUrl": "https://eittolainen.itch.io/eitto-games-launcher",
   "games": [
